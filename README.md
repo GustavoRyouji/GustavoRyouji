@@ -121,12 +121,7 @@ I’m currently focused on building practical projects in data analytics, databa
 
 [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=GustavoRyouji)](https://github.com/stats-organization/github-stats-extended)
 
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=GustavoRyouji&theme=midnight-purple&layout=compact&custom_title=Tecnologias&langs_count=9&cache_seconds=3600" 
-  />
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=GustavoRyouji&layout=compact&langs_count=6)
 <br>
 <br>
 <br>
