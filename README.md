@@ -1,6 +1,6 @@
 # Gustavo Ferreira
 
-Data Analytics Student | Python | SQL | Power BI
+Data Analytics Student | Python | SQL | Power BI | Excel
 
 I’m currently focused on building practical projects in data analytics, database management, and business intelligence.
 
