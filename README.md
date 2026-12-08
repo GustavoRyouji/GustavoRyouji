@@ -123,15 +123,7 @@ I’m currently focused on building practical projects in data analytics, databa
 
 ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=GustavoRyouji&layout=compact&langs_count=6)
 <br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
+
 
 ## Projects
 
