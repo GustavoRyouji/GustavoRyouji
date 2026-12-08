@@ -126,6 +126,9 @@ I’m currently focused on building practical projects in data analytics, databa
     src="https://github-readme-stats.vercel.app/api?username=GustavoRyouji&show_icons=true&theme=midnight-purple&include_all_commits=true&locale=pt-br&cache_seconds=3600" 
   />
 
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=GustavoRyouji)](https://github.com/stats-organization/github-stats-extended)
+
+
 <img 
       align="left" 
       alt="GitHub Stats" 
