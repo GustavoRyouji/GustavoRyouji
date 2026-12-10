@@ -136,6 +136,14 @@ A Python and SQLite project for managing books, users, and loans.
 SQL analysis of the Chinook sales database, exploring revenue distribution by country and music genre using aggregations,
 JOINs, and structured business questions.
 
+* Video Game Sales Analysis
+
+Exploratory data analysis of the video game industry using Python, Pandas, Matplotlib, and Seaborn, investigating historical trends, platform performance, and global sales patterns.
+
+* MaxTech E-commerce
+
+An academic e-commerce project for a fictional gaming store, featuring product listings, shopping cart, favorites, user authentication, and simulated checkout using HTML, CSS, and JavaScript.
+
 ---
 
 ## Currently Learning
